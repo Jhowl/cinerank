@@ -1,0 +1,4 @@
+ - Add individual movie detail pages /movie/[id]                                                                                                                                                                    
+  - Add NextAuth for login
+                                                                                                                                                            
+  - Set NEXT_PUBLIC_SITE_URL to your Cloudflare tunnel domain in .env.local    
